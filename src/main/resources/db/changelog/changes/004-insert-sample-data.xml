@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.20.xsd">
+
+    <changeSet id="004" author="Dmitry Voevodov">
+
+        <!-- ==================== HOTELS ==================== -->
+
+        <insert tableName="hotels">
+            <column name="name" value="DoubleTree by Hilton Minsk"/>
+            <column name="description" value="The DoubleTree by Hilton Hotel Minsk offers 193 luxurious rooms in the Belorussian capital and stunning views of Minsk city from the hotel's 20th floor ..."/>
+            <column name="brand" value="Hilton"/>
+            <column name="house_number" valueNumeric="9"/>
+            <column name="street" value="Pobediteley Avenue"/>
+            <column name="city" value="Minsk"/>
+            <column name="country" value="Belarus"/>
+            <column name="post_code" value="220004"/>
+            <column name="phone" value="+375 17 309-80-00"/>
+            <column name="email" value="doubletreeminsk.info@hilton.com"/>
+            <column name="check_in" value="14:00"/>
+            <column name="check_out" value="12:00"/>
+        </insert>
+
+        <insert tableName="hotels">
+            <column name="name" value="Marriott Minsk"/>
+            <column name="description" value="The Marriott Minsk is a modern business hotel located in the heart of the city, offering premium facilities for both leisure and corporate guests."/>
+            <column name="brand" value="Marriott"/>
+            <column name="house_number" valueNumeric="12"/>
+            <column name="street" value="Kirova Street"/>
+            <column name="city" value="Minsk"/>
+            <column name="country" value="Belarus"/>
+            <column name="post_code" value="220030"/>
+            <column name="phone" value="+375 17 268-38-00"/>
+            <column name="email" value="info@marriottminsk.com"/>
+            <column name="check_in" value="15:00"/>
+            <column name="check_out" value="12:00"/>
+        </insert>
+
+        <insert tableName="hotels">
+            <column name="name" value="Hampton by Hilton Brest"/>
+            <column name="description" value="Hampton by Hilton Brest offers comfortable and affordable accommodation near the Brest Fortress, perfect for both tourists and business travelers."/>
+            <column name="brand" value="Hilton"/>
+            <column name="house_number" valueNumeric="2"/>
+            <column name="street" value="Moskovskaya Street"/>
+            <column name="city" value="Brest"/>
+            <column name="country" value="Belarus"/>
+            <column name="post_code" value="224000"/>
+            <column name="phone" value="+375 162 20-20-20"/>
+            <column name="email" value="info@hamptonbrest.com"/>
+            <column name="check_in" value="14:00"/>
+            <column name="check_out" value="11:00"/>
+        </insert>
+
+        <!-- ==================== AMENITIES ==================== -->
+
+        <insert tableName="amenities"><column name="name" value="Free parking"/></insert>
+        <insert tableName="amenities"><column name="name" value="Free WiFi"/></insert>
+        <insert tableName="amenities"><column name="name" value="Non-smoking rooms"/></insert>
+        <insert tableName="amenities"><column name="name" value="Concierge"/></insert>
+        <insert tableName="amenities"><column name="name" value="On-site restaurant"/></insert>
+        <insert tableName="amenities"><column name="name" value="Fitness center"/></insert>
+        <insert tableName="amenities"><column name="name" value="Pet-friendly rooms"/></insert>
+        <insert tableName="amenities"><column name="name" value="Room service"/></insert>
+        <insert tableName="amenities"><column name="name" value="Business center"/></insert>
+        <insert tableName="amenities"><column name="name" value="Meeting rooms"/></insert>
+        <insert tableName="amenities"><column name="name" value="Swimming pool"/></insert>
+        <insert tableName="amenities"><column name="name" value="Spa"/></insert>
+
+        <!-- ==================== HOTEL AMENITIES ==================== -->
+
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="1"/><column name="amenity_id" valueNumeric="1"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="1"/><column name="amenity_id" valueNumeric="2"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="1"/><column name="amenity_id" valueNumeric="3"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="1"/><column name="amenity_id" valueNumeric="4"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="1"/><column name="amenity_id" valueNumeric="5"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="1"/><column name="amenity_id" valueNumeric="6"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="1"/><column name="amenity_id" valueNumeric="7"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="1"/><column name="amenity_id" valueNumeric="8"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="1"/><column name="amenity_id" valueNumeric="9"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="1"/><column name="amenity_id" valueNumeric="10"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="1"/><column name="amenity_id" valueNumeric="11"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="1"/><column name="amenity_id" valueNumeric="12"/></insert>
+
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="2"/><column name="amenity_id" valueNumeric="2"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="2"/><column name="amenity_id" valueNumeric="3"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="2"/><column name="amenity_id" valueNumeric="4"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="2"/><column name="amenity_id" valueNumeric="5"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="2"/><column name="amenity_id" valueNumeric="6"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="2"/><column name="amenity_id" valueNumeric="8"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="2"/><column name="amenity_id" valueNumeric="9"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="2"/><column name="amenity_id" valueNumeric="10"/></insert>
+
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="3"/><column name="amenity_id" valueNumeric="1"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="3"/><column name="amenity_id" valueNumeric="2"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="3"/><column name="amenity_id" valueNumeric="3"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="3"/><column name="amenity_id" valueNumeric="6"/></insert>
+        <insert tableName="hotel_amenities"><column name="hotel_id" valueNumeric="3"/><column name="amenity_id" valueNumeric="8"/></insert>
+
+    </changeSet>
+
+</databaseChangeLog>
